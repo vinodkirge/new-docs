@@ -1,0 +1,46 @@
+.agent-container {
+  padding: 20px;
+}
+
+.agent-card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.agent-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.agent-card:hover {
+  background: #eaf3ff;
+}
+
+.agent-modal {
+  position: fixed;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 25px;
+  border: 2px solid #0077cc;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  z-index: 1000;
+}
+
+.agent-modal button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
