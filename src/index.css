@@ -50,7 +50,7 @@ body {
     width: 260px;
     box-shadow: none;
   }
-  .app-main { margin-left: 260px; } /* space for sidebar */
+  .app-main { margin-left: 60px; } /* space for sidebar */
 }
 
 /* Sidebar content */

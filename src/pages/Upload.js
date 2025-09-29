@@ -32,7 +32,7 @@ export default function Upload() {
   };
 
   return (
-    <div style={{ padding: "30px", background: "#F3F4F6", minHeight: "100vh", fontFamily: "Inter, sans-serif" }}>
+    <div style={{ padding: "60px", background: "#F3F4F6", minHeight: "100vh", fontFamily: "Inter, sans-serif" }}>
       {/* Header */}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "24px" }}>
         <div>
@@ -98,7 +98,7 @@ export default function Upload() {
         background: "#fff",
         borderRadius: "16px",
         padding: "30px",
-        maxWidth: "800px",
+        maxWidth: "900px",
         boxShadow: "0 4px 16px rgba(0,0,0,0.08)",
       }}>
         <form onSubmit={handleSubmit}>
